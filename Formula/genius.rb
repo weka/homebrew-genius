@@ -5,20 +5,20 @@
 class Genius < Formula
   desc "Command-line client for Genius, the Jira ticket analysis service"
   homepage "https://github.com/weka/genius-api"
-  version "0.43.43"
+  version "0.43.44"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/weka/homebrew-genius/releases/download/v0.43.43/genius_0.43.43_darwin_amd64.tar.gz"
-      sha256 "31e4a8dcf99e870aaa65fcc65255241c3e0ee260252551f91767bdc1a95480f8"
+      url "https://github.com/weka/homebrew-genius/releases/download/v0.43.44/genius_0.43.44_darwin_amd64.tar.gz"
+      sha256 "b36cc1b55cc6ea9cce958e77e6df83e732956da5c31c885b8f68c78498433ada"
 
       define_method(:install) do
         bin.install "genius"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/weka/homebrew-genius/releases/download/v0.43.43/genius_0.43.43_darwin_arm64.tar.gz"
-      sha256 "068708ec60c95a8883218d720d9e6b308aed3cb7b818bc40fe2f855a4e29eb94"
+      url "https://github.com/weka/homebrew-genius/releases/download/v0.43.44/genius_0.43.44_darwin_arm64.tar.gz"
+      sha256 "b7405d8db310d7bc016ac0e1dce8567ea18c7d51c5c8857c972a9a798ecf2013"
 
       define_method(:install) do
         bin.install "genius"
@@ -28,15 +28,15 @@ class Genius < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/weka/homebrew-genius/releases/download/v0.43.43/genius_0.43.43_linux_amd64.tar.gz"
-      sha256 "466d80dc8b8f2d06f672069b0ea1e0221afc4a2902e84f4eb905e897b89a1d0d"
+      url "https://github.com/weka/homebrew-genius/releases/download/v0.43.44/genius_0.43.44_linux_amd64.tar.gz"
+      sha256 "6826eaaf8f68f2db7ee5886742bd22a3dcf1ada6ab09e857df435b30a50ccf75"
       define_method(:install) do
         bin.install "genius"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/weka/homebrew-genius/releases/download/v0.43.43/genius_0.43.43_linux_arm64.tar.gz"
-      sha256 "6f20d780c846e8008616e50d4e7f929f6188dee07ff26f7dfa6e4491caf87c61"
+      url "https://github.com/weka/homebrew-genius/releases/download/v0.43.44/genius_0.43.44_linux_arm64.tar.gz"
+      sha256 "7f3a222ff7ac6ef2e6ae89826a4bed0dd7e6cad9f23d9d8b2be98022042fce01"
       define_method(:install) do
         bin.install "genius"
       end
